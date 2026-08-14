@@ -5,4 +5,4 @@ class game:
     pass
 
 class screen:
-    pass.
+    pass
